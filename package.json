@@ -1,0 +1,11 @@
+{
+  "name": "hotel-marisol",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=esm --outfile=dist/main.js --legal-comments=linked",
+    "test": "node check.mjs"
+  },
+  "dependencies": { "three": "0.182.0" },
+  "devDependencies": { "esbuild": "0.25.12" }
+}
