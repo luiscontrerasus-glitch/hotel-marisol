@@ -1,7 +1,5 @@
 # Hotel Marisol
 
-**Experimental prototype (December 2026).** This is an AI-assisted graphics experiment. Luis directed the concept and visual revisions; Astra generated implementation code and art-generation scripts. Existing third-party asset and engine credits are preserved below. The repository contains the browser source and art-generation scripts. A release archive containing the full runnable distribution, textures and editable Blender scene is prepared; the repository alone does not include those large assets. The full archive is required to follow the launch instructions below.
-
 A first-person walk through a tropical hotel during a storm. The lobby, terrace and architectural details were built for this project. The explored space measures about 18 by 20 metres. The hosted experience runs entirely in the browser. There are no analytics, account hooks, network services or runtime asset CDNs in the application.
 
 ## Walk
